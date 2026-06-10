@@ -55,7 +55,7 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(sys.argv[0]))
 LANG_FILE = os.path.join(SCRIPT_DIR, ".lang_config")
 LOCALE_DIR = os.path.join(SCRIPT_DIR, "locales")
 
-GITHUB_LOCALE_URL = "https://raw.githubusercontent.com/Erzambayu/Auto-UBL-Req/main/locales/"
+GITHUB_LOCALE_URL = "https://raw.githubusercontent.com/Erzambayu/mchrbl-cli/main/locales/"
 
 MENU_BAHASA = {
     "1": {"code": "id", "name": "Bahasa Indonesia"},
@@ -302,7 +302,7 @@ def test_cookie(cookie: str, label: str) -> bool:
 
 # ─────────────────────── UPDATE CHECKER ─────────────────────── #
 def check_update() -> None:
-    BASE          = "https://raw.githubusercontent.com/Erzambayu/Auto-UBL-Req/refs/heads/main/"
+    BASE          = "https://raw.githubusercontent.com/Erzambayu/mchrbl-cli/refs/heads/main/"
     url_script    = BASE + "autoubl.py"
     url_changelog = BASE + "changelog.txt"
 

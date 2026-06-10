@@ -55,7 +55,7 @@ pkg install python git curl -y
 ```
 lalu copy ini di terminal mu
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/Erzambayu/Auto-UBL-Req/refs/heads/main/install.sh)
+bash <(curl -s https://raw.githubusercontent.com/Erzambayu/mchrbl-cli/refs/heads/main/install.sh)
 ```
 reload termux mu dan ketik
 ```bash

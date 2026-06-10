@@ -51,7 +51,7 @@ pkg install python git curl -y
 Next, copy and paste this into your terminal:
 
 ```bash
-bash <(curl -s https://raw.githubusercontent.com/Erzambayu/Auto-UBL-Req/refs/heads/main/install.sh)
+bash <(curl -s https://raw.githubusercontent.com/Erzambayu/mchrbl-cli/refs/heads/main/install.sh)
 ```
 
 Restart/reload your Termux and type:

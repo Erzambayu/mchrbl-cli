@@ -30,7 +30,7 @@ pip install requests colorama ntplib
 # 4. Unduh script autoubl.py
 SCRIPT_PATH="$HOME/autoubl.py"
 echo "[Info.] Mengunduh autoubl.py..."
-wget -O "$SCRIPT_PATH" "https://raw.githubusercontent.com/Erzambayu/Auto-UBL-Req/refs/heads/main/autoubl.py"
+wget -O "$SCRIPT_PATH" "https://raw.githubusercontent.com/Erzambayu/mchrbl-cli/refs/heads/main/autoubl.py"
 
 # 5. Tambahkan alias ubl-go
 echo "[Info.] Membuat alias ubl-go..."
