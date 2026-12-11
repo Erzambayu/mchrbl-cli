@@ -74,3 +74,17 @@ ubl-go
 5. Cari di bagian **Headers** cari apapun yg ada kata `Cookie:`. 
 6. Salin text panjang setelah kata `Cookie:` yg punya awalan `new_bbs_serviceToken`.
 7. Udah tinggal paste/tempel aja di tool nya.
+
+<!-- educational-use-disclaimer -->
+---
+
+## ⚠️ Disclaimer / Penafian
+
+**Untuk tujuan pendidikan, pembelajaran, dan riset keamanan yang sah.** / *For educational and authorized security research purposes only.*
+
+Proyek ini adalah alat otomasi/bot. Gunakan **hanya** untuk pembelajaran otomasi pada akun milik sendiri. Dilarang digunakan untuk spam, pelecehan, pembuatan akun massal, atau aktivitas lain yang melanggar Ketentuan Layanan platform.
+
+- Penulis tidak bertanggung jawab atas penyalahgunaan, kerusakan, atau pelanggaran hukum yang dilakukan pengguna. Seluruh tanggung jawab penggunaan berada pada pengguna.
+- Perangkat lunak disediakan **"sebagaimana adanya" (as-is)**, tanpa jaminan apa pun, tersurat maupun tersirat.
+- Dengan menggunakan proyek ini, kamu setuju mematuhi hukum yang berlaku serta Ketentuan Layanan platform terkait.
+- Pemilik hak cipta yang keberatan atas konten di repositori ini dapat menghubungi pemilik akun GitHub untuk penghapusan.
